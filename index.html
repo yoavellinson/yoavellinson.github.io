@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yoav Ellinson</title>
+  <meta name="description" content="Yoav Ellinson — research in speech enhancement and audio signal processing.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>〰️</text></svg>">
+</head>
+<body>
+  <header class="site-header">
+    <nav>
+      <a class="brand" href="#">Yoav Ellinson</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ABOUT -->
+    <section id="about" class="hero">
+      <img class="portrait" src="assets/profile.svg" alt="Portrait of Yoav Ellinson" width="160" height="160">
+      <div>
+        <h1>Yoav Ellinson</h1>
+        <!-- TODO: set your actual role and affiliation -->
+        <p class="role">Researcher · Bar-Ilan University</p>
+        <p>
+          I work on <strong>speech enhancement</strong> and <strong>audio signal processing</strong>,
+          building deep-learning models that recover clean speech from noisy, reverberant recordings.
+          <!-- TODO: replace with your own 2–4 sentence bio -->
+          I'm interested in where classical signal processing and neural networks meet.
+        </p>
+        <ul class="links">
+          <!-- TODO: fill in the real URLs; delete any you don't use -->
+          <li><a href="mailto:you@example.com">Email</a></li>
+          <li><a href="https://github.com/yoavellinson">GitHub</a></li>
+          <li><a href="#">Google Scholar</a></li>
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="assets/cv.pdf">CV</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Research interests</h2>
+      <ul class="tags">
+        <li>Speech enhancement</li>
+        <li>Audio signal processing</li>
+        <li>Deep learning for audio</li>
+        <li>Robotics (ROS)</li>
+      </ul>
+    </section>
+
+    <!-- NEWS -->
+    <section id="news">
+      <h2>News</h2>
+      <ul class="news">
+        <!-- TODO: newest first -->
+        <li><time datetime="2026-12">Dec 2026</time> Launched this website.</li>
+      </ul>
+    </section>
+
+    <!-- PUBLICATIONS -->
+    <section id="publications">
+      <h2>Publications</h2>
+      <!-- TODO: copy this block once per paper. Wrap your own name in <b>. -->
+      <article class="pub">
+        <p class="pub-title">Paper title goes here</p>
+        <p class="pub-authors"><b>Y. Ellinson</b>, Co-Author A, Co-Author B</p>
+        <p class="pub-venue">Venue / Conference, Year</p>
+        <p class="pub-links">
+          <a href="#">PDF</a>
+          <a href="#">Code</a>
+          <a href="#">Audio samples</a>
+        </p>
+      </article>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="cards">
+        <!-- TODO: edit titles, descriptions and links -->
+        <article class="card">
+          <h3>Speech enhancement model</h3>
+          <p>Neural network for denoising speech recordings, trained end-to-end on noisy/clean pairs.</p>
+          <a href="#">Code →</a>
+        </article>
+        <article class="card">
+          <h3>ROS robotics package</h3>
+          <p>A ROS package for robot control and sensing.</p>
+          <a href="#">Code →</a>
+        </article>
+        <article class="card">
+          <h3>Barista station</h3>
+          <p>A coffee-bar organizer designed in Fusion 360 and 3D-printed in PLA.</p>
+          <a href="#">Details →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <!-- TODO: your public email -->
+      <p>The best way to reach me is by <a href="mailto:you@example.com">email</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year">2026</span> Yoav Ellinson</p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
