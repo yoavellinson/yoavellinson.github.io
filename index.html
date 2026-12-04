@@ -28,20 +28,21 @@
       <img class="portrait" src="assets/profile.svg" alt="Portrait of Yoav Ellinson" width="160" height="160">
       <div>
         <h1>Yoav Ellinson</h1>
-        <!-- TODO: set your actual role and affiliation -->
-        <p class="role">Researcher · Bar-Ilan University</p>
+        <!-- TODO: set your exact role (e.g. PhD student) -->
+        <p class="role">Speech &amp; Audio Signal Processing · Faculty of Engineering, Bar-Ilan University</p>
         <p>
-          I work on <strong>speech enhancement</strong> and <strong>audio signal processing</strong>,
-          building deep-learning models that recover clean speech from noisy, reverberant recordings.
-          <!-- TODO: replace with your own 2–4 sentence bio -->
-          I'm interested in where classical signal processing and neural networks meet.
+          I work on <strong>speech enhancement</strong> and <strong>target speaker extraction</strong>,
+          building deep-learning models that pull a desired speaker out of noisy, multi-talker scenes.
+          My recent work uses individualized HRTFs for binaural speaker extraction that preserves spatial cues,
+          and diffusion-based audio-visual separation of speech and background noise.
         </p>
         <ul class="links">
-          <!-- TODO: fill in the real URLs; delete any you don't use -->
-          <li><a href="mailto:you@example.com">Email</a></li>
+          <li><a href="mailto:yoav.ellinson@biu.ac.il">Email</a></li>
           <li><a href="https://github.com/yoavellinson">GitHub</a></li>
-          <li><a href="#">Google Scholar</a></li>
-          <li><a href="#">LinkedIn</a></li>
+          <!-- TODO: add your Scholar profile URL, then uncomment -->
+          <!-- <li><a href="https://scholar.google.com/citations?user=XXXX">Google Scholar</a></li> -->
+          <li><a href="https://arxiv.org/a/ellinson_y_1">arXiv</a></li>
+          <li><a href="https://il.linkedin.com/in/yoav-ellinson">LinkedIn</a></li>
           <li><a href="assets/cv.pdf">CV</a></li>
         </ul>
       </div>
@@ -51,9 +52,10 @@
       <h2>Research interests</h2>
       <ul class="tags">
         <li>Speech enhancement</li>
-        <li>Audio signal processing</li>
-        <li>Deep learning for audio</li>
-        <li>Speech separation</li>
+        <li>Target speaker extraction</li>
+        <li>Binaural audio &amp; HRTFs</li>
+        <li>Audio-visual speech separation</li>
+        <li>Diffusion models for audio</li>
       </ul>
     </section>
 
@@ -61,23 +63,42 @@
     <section id="news">
       <h2>News</h2>
       <ul class="news">
-        <!-- TODO: newest first -->
-        <li><time datetime="2026-12">Dec 2026</time> Launched this website.</li>
+        <li><time datetime="2026-03">Mar 2026</time> New preprint: HRTF-guided binaural target speaker extraction with real-world validation.</li>
+        <li><time datetime="2026-02">Feb 2026</time> New preprint: SSNAPS, audio-visual separation of speech and noise with diffusion inverse sampling.</li>
+        <li><time datetime="2025-07">Jul 2025</time> New preprint: binaural target speaker extraction using individualized HRTFs.</li>
       </ul>
     </section>
 
     <!-- PUBLICATIONS -->
     <section id="publications">
       <h2>Publications</h2>
-      <!-- TODO: copy this block once per paper. Wrap your own name in <b>. -->
       <article class="pub">
-        <p class="pub-title">Paper title goes here</p>
-        <p class="pub-authors"><b>Y. Ellinson</b>, Co-Author A, Co-Author B</p>
-        <p class="pub-venue">Venue / Conference, Year</p>
+        <p class="pub-title">HRTF-guided Binaural Target Speaker Extraction with Real-World Validation</p>
+        <p class="pub-authors"><b>Y. Ellinson</b>, S. Gannot</p>
+        <p class="pub-venue">arXiv preprint, 2026</p>
         <p class="pub-links">
-          <a href="#">PDF</a>
-          <a href="#">Code</a>
-          <a href="#">Audio samples</a>
+          <a href="https://arxiv.org/abs/2603.16668">arXiv</a>
+          <a href="https://arxiv.org/pdf/2603.16668">PDF</a>
+        </p>
+      </article>
+      <article class="pub">
+        <p class="pub-title">SSNAPS: Audio-Visual Separation of Speech and Background Noise with Diffusion Inverse Sampling</p>
+        <p class="pub-authors">Y. Yemini, <b>Y. Ellinson</b>, R. Ben-Ari, S. Gannot, E. Fetaya</p>
+        <p class="pub-venue">arXiv preprint, 2026</p>
+        <p class="pub-links">
+          <a href="https://arxiv.org/abs/2602.01394">arXiv</a>
+          <a href="https://arxiv.org/pdf/2602.01394">PDF</a>
+          <a href="https://github.com/yochaiye/ssnaps/">Code</a>
+        </p>
+      </article>
+      <article class="pub">
+        <p class="pub-title">Binaural Target Speaker Extraction using Individualized HRTF</p>
+        <p class="pub-authors"><b>Y. Ellinson</b>, S. Gannot</p>
+        <p class="pub-venue">arXiv preprint, 2025</p>
+        <p class="pub-links">
+          <a href="https://arxiv.org/abs/2507.19369">arXiv</a>
+          <a href="https://arxiv.org/pdf/2507.19369">PDF</a>
+          <a href="https://bi-ctse-hrtf.github.io">Demo</a>
         </p>
       </article>
     </section>
@@ -86,11 +107,15 @@
     <section id="projects">
       <h2>Projects</h2>
       <div class="cards">
-        <!-- TODO: edit titles, descriptions and links -->
         <article class="card">
-          <h3>Speech enhancement model</h3>
-          <p>Neural network for denoising speech recordings, trained end-to-end on noisy/clean pairs.</p>
-          <a href="#">Code →</a>
+          <h3>Binaural speaker extraction</h3>
+          <p>Extracting a target speaker from binaural mixtures using individualized HRTFs, preserving spatial cues.</p>
+          <a href="https://bi-ctse-hrtf.github.io">Audio demo →</a>
+        </article>
+        <article class="card">
+          <h3>SSNAPS</h3>
+          <p>Audio-visual separation of speech and background noise via diffusion inverse sampling.</p>
+          <a href="https://github.com/yochaiye/ssnaps/">Code →</a>
         </article>
       </div>
     </section>
@@ -98,8 +123,7 @@
     <!-- CONTACT -->
     <section id="contact">
       <h2>Contact</h2>
-      <!-- TODO: your public email -->
-      <p>The best way to reach me is by <a href="mailto:you@example.com">email</a>.</p>
+      <p>The best way to reach me is by <a href="mailto:yoav.ellinson@biu.ac.il">email</a>.</p>
     </section>
   </main>
 
